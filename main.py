@@ -5,6 +5,8 @@ The line: you sleep while the agent hunts, ships, passes and collects.
 """
 import os
 
+# Revised after a local run: four verbs carry the whole pitch.
+
 TEXT = (
     "You sleep; it hunts open bounties, ships the fix, passes the checks, "
     "and brings home the payout."
